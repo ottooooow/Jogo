@@ -1,0 +1,6 @@
+{
+  "name": "Pesadelo de Massinha",
+  "description": "Protótipo 3D da Fase 1 de Pesadelo de Massinha: movimentação, câmeras (3ª e 1ª pessoa), Quarto do Johnny em blocos e IA do monstro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
